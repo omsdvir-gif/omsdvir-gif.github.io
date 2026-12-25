@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.dvir.homie",
+    "sha256_cert_fingerprints": ["E6:84:59:80:C2:E0:36:46:9E:33:05:47:6F:58:32:45:31:52:5D:CF:66:3E:25:51:7E:EB:08:BD:5C:19:D9:A5"]
+  }
+}]
